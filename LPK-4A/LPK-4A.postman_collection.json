@@ -1,0 +1,76 @@
+{
+  "info": {
+    "name": "LKP 4A",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "1. GET semua",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:3000/api/items"
+      }
+    },
+    {
+      "name": "2. GET by id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://localhost:3000/api/items/1"
+      }
+    },
+    {
+      "name": "3. POST",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://localhost:3000/api/items",
+        "body": {
+          "mode": "raw",
+          "raw": "{ \"nama\": \"Keyboard\", \"harga\": 300000 }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "4. PUT",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://localhost:3000/api/items/1",
+        "body": {
+          "mode": "raw",
+          "raw": "{ \"harga\": 7500000 }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "5. DELETE",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": "http://localhost:3000/api/items/2"
+      }
+    }
+  ]
+}
